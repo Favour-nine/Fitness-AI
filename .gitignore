@@ -1,0 +1,12 @@
+node_modules
+dist
+dev-dist
+.env
+.env.local
+server/node_modules
+server/.env
+android
+ios
+*.log
+.DS_Store
+*.tsbuildinfo

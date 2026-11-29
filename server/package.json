@@ -1,0 +1,19 @@
+{
+  "name": "fitcoach-ai-server",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Small API that relays FitCoach coach questions to Claude, keeping the API key on the server.",
+  "type": "module",
+  "main": "index.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.60.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^5.1.0"
+  }
+}
